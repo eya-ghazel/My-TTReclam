@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/img">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="110dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="20dp"
+        android:background="@drawable/bg_header_accueil">
+
+        <ImageView
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:src="@drawable/logott"
+            android:contentDescription="Logo Tunisie Telecom" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="15dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="My TTReclam"
+                android:textColor="#FFFFFF"
+                android:textSize="25sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Votre réclamation, notre priorité"
+                android:textColor="#E8DEFF"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Mes réclamations"
+                android:textColor="#302080"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Consultez toutes vos réclamations et suivez leur statut."
+                android:textColor="#8589A8"
+                android:textSize="14sp"
+                android:layout_marginBottom="24dp" />
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none"
+                android:layout_marginBottom="24dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/filtreToutes"
+                        android:layout_width="100dp"
+                        android:layout_height="48dp"
+                        android:gravity="center"
+                        android:text="Toutes"
+                        android:textColor="#FFFFFF"
+                        android:textStyle="bold"
+                        android:backgroundTint="#673DE6"
+                        android:background="@drawable/bg_bouton_inscription" />
+
+                    <TextView
+                        android:id="@+id/filtreEnCours"
+                        android:layout_width="110dp"
+                        android:layout_height="48dp"
+                        android:gravity="center"
+                        android:text="En cours"
+                        android:textColor="#673DE6"
+                        android:layout_marginStart="8dp"
+                        android:background="@drawable/bg_champ_inscription" />
+
+                    <TextView
+                        android:id="@+id/filtreResolues"
+                        android:layout_width="110dp"
+                        android:layout_height="48dp"
+                        android:gravity="center"
+                        android:text="Résolues"
+                        android:textColor="#673DE6"
+                        android:layout_marginStart="8dp"
+                        android:background="@drawable/bg_champ_inscription" />
+
+                    <TextView
+                        android:id="@+id/filtreRejetees"
+                        android:layout_width="110dp"
+                        android:layout_height="48dp"
+                        android:gravity="center"
+                        android:text="Rejetées"
+                        android:textColor="#673DE6"
+                        android:layout_marginStart="8dp"
+                        android:background="@drawable/bg_champ_inscription" />
+
+                </LinearLayout>
+            </HorizontalScrollView>
+            <LinearLayout
+                android:id="@+id/layoutToutesReclamations"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="#FFFFFF">
+
+        <TextView
+            android:id="@+id/navAccueil"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="⌂\nAccueil"
+            android:textColor="#9295B4"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/navReclamations"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="▤\nRéclamations"
+            android:textColor="#673DE6"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/navAjouter"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:background="@drawable/bg_bouton_inscription"
+            android:text="+"
+            android:textColor="@color/white"
+            android:textSize="32sp"
+            app:backgroundTint="#F02F98" />
+
+        <TextView
+            android:id="@+id/navNotifications"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="♧\nNotifications"
+            android:textColor="#9295B4"
+            android:textSize="11sp" />
+
+        <TextView
+            android:id="@+id/navDeconnexion"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="⏻\nDéconnexion"
+            android:textColor="#9295B4"
+            android:textSize="11sp" />
+
+    </LinearLayout>
+
+</LinearLayout>

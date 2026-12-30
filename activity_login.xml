@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="@drawable/img"
+    android:fitsSystemWindows="true">
+    <ImageView
+        android:id="@+id/logoLogin"
+        android:layout_width="145dp"
+        android:layout_height="109dp"
+        android:layout_marginTop="18dp"
+        android:layout_marginRight="113dp"
+        android:src="@drawable/logott"
+        android:scaleType="fitCenter"
+        android:contentDescription="Logo Tunisie Telecom" />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginLeft="10dp"
+        android:text="Bienvenue"
+        android:textColor="#2816C8"
+        android:textSize="32sp"
+        android:textStyle="bold" />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginLeft="8dp"
+        android:text="Connectez-vous à votre compte\npour accéder à vos services"
+        android:textColor="#718096"
+        android:textSize="17sp"
+        android:lineSpacingExtra="4dp" />
+    <View
+        android:layout_width="65dp"
+        android:layout_height="5dp"
+        android:layout_gravity="start"
+        android:layout_marginTop="11dp"
+        android:layout_marginBottom="24dp"/>
+
+    <LinearLayout
+        android:layout_width="350dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_cadre_blanc"
+        android:elevation="3dp"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <EditText
+            android:id="@+id/etTelephone"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/bg_champ_inscription"
+            android:hint=" Numéro de téléphone"
+            android:inputType="phone"
+            android:maxLength="8"
+            android:paddingStart="18dp"
+            android:paddingEnd="14dp"
+            android:singleLine="true"
+            android:textColor="#263448"
+            android:textColorHint="#718096"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/etMotDePasse"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_champ_inscription"
+            android:hint=" Mot de passe"
+            android:inputType="textPassword"
+            android:paddingStart="18dp"
+            android:paddingEnd="14dp"
+            android:singleLine="true"
+            android:textColor="#263448"
+            android:textColorHint="#718096"
+            android:textSize="16sp" />
+
+        <CheckBox
+            android:id="@+id/cbRemember"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:buttonTint="#593DDF"
+            android:text="Se souvenir de moi"
+            android:textColor="#593DDF"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/btnConnexion"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_bouton_inscription"
+            android:text="Se connecter   →"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:backgroundTint="#FF0D94" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="26dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1"
+                android:background="#E8DDE5" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="14dp"
+                android:layout_marginEnd="14dp"
+                android:text="Ou"
+                android:textColor="#718096"
+                android:textSize="15sp" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1"
+                android:background="#E8DDE5" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pas encore de compte ?"
+                android:textColor="#593DDF"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tvInscription"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:text="S’inscrire →"
+                android:textColor="#E63D96"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
